@@ -1,107 +1,54 @@
-# Gizlilik Politikası
+# Gizlilik Politikası / Privacy Policy
 
-## 1. Giriş
+**Geliştirici / Developer:** Reşit Oğulcan Özkan
+**E-posta / Email:** ogulcan28789@gmail.com
+**Yürürlük tarihi / Effective date:** 23.12.2026
 
-Bu Gizlilik Politikası, uygulamalarımızın nasıl çalıştığını, hangi verileri topladığını ve bu verileri nasıl koruduğumuzu açıklar. Uygulamayı kullanarak, bu gizlilik politikasını kabul etmiş sayılırsınız.
+Bu politika, geliştirici Reşit Oğulcan Özkan'ın Google Play'deki şu Android uygulamaları için geçerlidir:
+This policy applies to the following Android apps published on Google Play by Reşit Oğulcan Özkan:
 
-## 2. Toplanan Veriler
+- KADERİNİ SEÇ DİLİNİ SAVAŞTIR (Legend of Language), `com.kaderinisecdilinisavastir`
+- Ehliyet Sınavı Soruları: RPG (Ehliyet Destanı), `com.roo.ehliyetdestani`
+- KPSS Yolculuğu: Macera RPG, `com.kpsswar.app`
 
-Uygulamalarımız şu verileri toplayabilir:
+## Türkçe
 
-- **Kişisel Bilgiler**: Ad, email, telefon numarası (eğer sağlanırsa)
-- **Kullanım Verileri**: Uygulama kullanım sıklığı, tercihler, ayarlar
-- **Teknik Veriler**: IP adresi, cihaz türü, işletim sistemi, tarayıcı bilgileri
-- **Konum Verileri**: GPS veya IP tabanlı konum (izin verilirse)
+**Kısaca.** Hesap açmanız gerekmez. Adınızı, e-postanızı veya telefonunuzu istemeyiz. Konum verisi toplamayız. Bizim bir sunucumuz yoktur; ilerlemeniz cihazınızda saklanır.
 
-## 3. Verilerin Kullanımı
+| Veri | Amaç | Nerede / kim |
+|---|---|---|
+| İlerleme, puan, ayarlar, tekrar kartları | Uygulamanın çalışması | Cihazınızda. Telefonunuzda Google yedeklemesi açıksa Android tarafından sizin Google hesabınıza yedeklenebilir |
+| Reklam kimliği, IP adresi, cihaz bilgisi, reklam etkileşimi | Yalnızca siz düğmeye bastığınızda gösterilen ödüllü reklamlar | Google AdMob |
+| Satın alma bilgisi | Premium'u açmak ve geri yüklemek | Google Play Faturalandırma. Ödeme bilgilerinizi görmeyiz |
+| Mikrofon sesi (anlık) | Konuşma pratiği; yalnızca mikrofon düğmesine dokunduğunuzda | Cihazınızın konuşma tanıma servisi. Uygulama ses kaydı saklamaz |
+| Sesli okunan metin | Telaffuz | Cihazınızın metin okuma motoru |
+| Bildirim ve kilit ekranı kartları (siz açarsanız) | Hatırlatma ve kelime kartı | Cihazınızda |
 
-Toplanan veriler aşağıdaki amaçlarla kullanılır:
+Google'ın verileri nasıl kullandığı: https://policies.google.com/technologies/partner-sites
 
-- Uygulamanın işlevselliğini sağlamak
-- Kullanıcı deneyimini iyileştirmek
-- Hataları düzeltmek ve sorunları gidermek
-- Güvenlik ve dolandırıcılık tespiti
-- Yasal yükümlülükleri yerine getirmek
+**Silme.** Uygulama içinde Ayarlar → tüm verileri sıfırla ile ya da uygulamayı kaldırarak cihazınızdaki verileri silebilirsiniz. Reklam kimliğinizi Android ayarlarından sıfırlayabilir veya silebilirsiniz.
 
-## 4. Veri Paylaşımı
+**Çocuklar.** Uygulamalar 13 yaş ve üzeri içindir; 13 yaşından küçüklerden bilerek veri toplamayız.
 
-Verileriniz aşağıdakilerle paylaşılabilir:
+**Haklarınız.** KVKK ve GDPR kapsamındaki erişim, düzeltme, silme ve itiraz hakları için yukarıdaki e-postaya yazın.
 
-- **Hizmet Sağlayıcılar**: Uygulamayı desteklemek için gerekli üçüncü taraf servisleri
-- **Yasal Gereklilikler**: Mahkeme kararı veya yasal talep durumunda
-- **İş Ortakları**: Sadece gerekli durumlarda ve gizlilik sözleşmesiyle
+## English
 
-Verileriniz hiçbir şekilde rızanız olmadan satılmayacaktır.
+**In short.** No account is required. We do not ask for your name, email or phone number. We do not collect location data. We run no server; your progress is stored on your device.
 
-## 5. Veri Güvenliği
+| Data | Purpose | Where / who |
+|---|---|---|
+| Progress, scores, settings, review cards | App functionality | On your device; Android may back it up to your own Google account if backup is enabled |
+| Advertising ID, IP address, device info, ad interactions | Rewarded ads, shown only when you tap the button | Google AdMob |
+| Purchase information | Unlock and restore Premium | Google Play Billing; we never see payment details |
+| Microphone audio (momentary) | Speaking practice, only when you tap the microphone | Your device's speech recognition service; the app stores no recordings |
+| Text read aloud | Pronunciation | Your device's text-to-speech engine |
+| Notifications and lock screen cards (only if you enable them) | Reminders and word cards | On your device |
 
-Verilerinizin güvenliğini korumak için:
+How Google uses data: https://policies.google.com/technologies/partner-sites
 
-- Şifreli bağlantılar (HTTPS/SSL) kullanırız
-- Erişim kontrolü ve kimlik doğrulaması uygularız
-- Düzenli güvenlik denetimleri yapırız
-- Güvenlik yazılımı ve duvarlar kullanırız
+**Deletion.** Use Settings → reset all data, or uninstall the app. You can reset or delete your advertising ID in Android settings.
 
-Ancak hiçbir internet tabanlı sistem %100 güvenli değildir.
+**Children.** The apps are intended for ages 13 and over.
 
-## 6. Çerezler ve İzleme Teknolojileri
-
-Uygulamalarımız çerezler ve benzer izleme teknolojileri kullanabilir:
-
-- **Fonksiyonel Çerezler**: Oturum ve tercihlerinizi hatırlamak için
-- **Analitik Çerezler**: Kullanım verilerini toplamak için
-- **Reklam Çerezleri**: İlgili reklamlar göstermek için
-
-Çerezleri tarayıcı ayarlarından kontrol edebilirsiniz.
-
-## 7. Kullanıcı Hakları
-
-Aşağıdaki hakklara sahipsiniz:
-
-- **Erişim Hakkı**: Depolanan verilerinizi görmek
-- **Düzeltme Hakkı**: Yanlış verileri düzeltmek
-- **Silme Hakkı**: Verilerinizi silmek talep etmek
-- **Taşınabilirlik Hakkı**: Verilerinizi başka servise taşımak
-- **İtiraz Hakkı**: İşlemeye itiraz etmek
-
-Bu haklarını kullanmak için bizimle iletişime geçiniz.
-
-## 8. Çocukların Gizliliği
-
-Uygulamalarımız 13 yaşından küçük çocukların kişisel verileri bilinçli olarak toplamaz. Eğer bir çocuğun verilerini topladığımızı öğrenirsek, derhal silmek için adım atarız.
-
-## 9. Üçüncü Taraf Servisleri
-
-Uygulamalarımız üçüncü taraf servisleri kullanabilir:
-
-- **Analitik**: Google Analytics, Firebase
-- **Ödeme**: Stripe, PayPal
-- **Sosyal Medya**: Facebook, Google, Twitter
-
-Bu servislerin kendi gizlilik politikaları vardır. Bunlar hakkında bilgi almak için ilgili web sitelerini ziyaret ediniz.
-
-## 10. Veri Saklama
-
-Verileriniz:
-
-- Gerekli olduğu süre boyunca saklanır
-- Hesap silme istenirse yapıldığında silinir
-- Yasal yükümlülükleri yerine getirmek için gereken sürece kadar saklanabilir
-
-## 11. Politika Değişiklikleri
-
-Bu Gizlilik Politikası zaman zaman güncellenebilir. Değişiklikleri uygulamada duyuracağız. Önemli değişikliklerde email ile bilgilendirileceksiniz.
-
-## 12. İletişim
-
-Gizlilik ile ilgili sorularınız veya endişeleriniz varsa bizimle iletişime geçiniz:
-
-- **Email**: privacy@example.com
-- **Web Sitesi**: https://www.example.com
-- **Adres**: [Şirketin Adı], [Adres]
-
----
-
-**Son Güncelleme**: 16 Haziran 2026
-
-**Yürürlük Tarihi**: 16 Haziran 2026
+**Your rights.** For access, correction, deletion or objection requests, email us at the address above. Changes to this policy are published on this page.

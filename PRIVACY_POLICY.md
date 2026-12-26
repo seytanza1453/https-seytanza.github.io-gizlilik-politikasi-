@@ -2,14 +2,14 @@
 
 **Geliştirici / Developer:** Reşit Oğulcan Özkan
 **E-posta / Email:** ogulcan28789@gmail.com
-**Yürürlük tarihi / Effective date:** 23.12.2026
+**Yürürlük tarihi / Effective date:** 26.12.2026
 
 Bu politika, geliştirici Reşit Oğulcan Özkan'ın Google Play'deki şu Android uygulamaları için geçerlidir:
 This policy applies to the following Android apps published on Google Play by Reşit Oğulcan Özkan:
 
 - KADERİNİ SEÇ DİLİNİ SAVAŞTIR (Legend of Language), `com.kaderinisecdilinisavastir`
-- Ehliyet Sınavı Soruları: RPG (Ehliyet Destanı), `com.roo.ehliyetdestani`
-- KPSS Yolculuğu: Macera RPG, `com.kpsswar.app`
+- Ehliyet Soruları Oyunu (eski adı: Ehliyet Sınavı Soruları: RPG), `com.roo.ehliyetdestani`
+- KPSS 2027 Soru Oyunu: Öğren (eski adı: KPSS Yolculuğu: Macera RPG), `com.kpsswar.app`
 
 ## Türkçe
 
@@ -18,7 +18,7 @@ This policy applies to the following Android apps published on Google Play by Re
 | Veri | Amaç | Nerede / kim |
 |---|---|---|
 | İlerleme, puan, ayarlar, tekrar kartları | Uygulamanın çalışması | Cihazınızda. Telefonunuzda Google yedeklemesi açıksa Android tarafından sizin Google hesabınıza yedeklenebilir |
-| Reklam kimliği, IP adresi, cihaz bilgisi, reklam etkileşimi | Yalnızca siz düğmeye bastığınızda gösterilen ödüllü reklamlar | Google AdMob |
+| Reklam kimliği, IP adresi, cihaz bilgisi, reklam etkileşimi | Ehliyet ve KPSS'te ekranın altındaki banner reklam; bütün uygulamalarda yalnızca siz düğmeye bastığınızda gösterilen ödüllü reklamlar | Google AdMob |
 | Satın alma bilgisi | Premium'u açmak ve geri yüklemek | Google Play Faturalandırma. Ödeme bilgilerinizi görmeyiz |
 | Mikrofon sesi (anlık) | Konuşma pratiği; yalnızca mikrofon düğmesine dokunduğunuzda | Cihazınızın konuşma tanıma servisi. Uygulama ses kaydı saklamaz |
 | Sesli okunan metin | Telaffuz | Cihazınızın metin okuma motoru |
@@ -39,7 +39,7 @@ Google'ın verileri nasıl kullandığı: https://policies.google.com/technologi
 | Data | Purpose | Where / who |
 |---|---|---|
 | Progress, scores, settings, review cards | App functionality | On your device; Android may back it up to your own Google account if backup is enabled |
-| Advertising ID, IP address, device info, ad interactions | Rewarded ads, shown only when you tap the button | Google AdMob |
+| Advertising ID, IP address, device info, ad interactions | Banner ad at the bottom of the screen in the Ehliyet and KPSS apps; in all apps, rewarded ads shown only when you tap the button | Google AdMob |
 | Purchase information | Unlock and restore Premium | Google Play Billing; we never see payment details |
 | Microphone audio (momentary) | Speaking practice, only when you tap the microphone | Your device's speech recognition service; the app stores no recordings |
 | Text read aloud | Pronunciation | Your device's text-to-speech engine |

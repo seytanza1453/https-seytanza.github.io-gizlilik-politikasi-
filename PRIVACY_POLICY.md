@@ -8,7 +8,7 @@ Bu politika, geliştirici Reşit Oğulcan Özkan'ın Google Play'deki şu Androi
 This policy applies to the following Android apps published on Google Play by Reşit Oğulcan Özkan:
 
 - KADERİNİ SEÇ DİLİNİ SAVAŞTIR (Legend of Language), `com.kaderinisecdilinisavastir`
-- Ehliyet Soruları Oyunu (eski adı: Ehliyet Sınavı Soruları: RPG), `com.roo.ehliyetdestani`
+- Ehliyet Sınav Soruları: Deneme (diğer adları: Ehliyet Soruları Oyunu, Ehliyet Sınavı Soruları: RPG), `com.roo.ehliyetdestani`
 - KPSS 2027 Soru Oyunu: Öğren (eski adı: KPSS Yolculuğu: Macera RPG), `com.kpsswar.app`
 
 ## Türkçe
